@@ -1,0 +1,100 @@
+{
+  "agent_player": {
+    "name": "Detective Morgan Vale",
+    "role": "Echo Agent",
+    "bio": "A seasoned Echo Agent with a reputation for thorough investigation. Your decisions shape the narrative."
+  },
+  "captain_reeves": {
+    "name": "Captain Sarah Reeves",
+    "role": "Your Superior",
+    "bio": "Hard-nosed precinct captain who values results over methods. She watches your reputation closely.",
+    "relationship": 50,
+    "portrait": "👮‍♀️"
+  },
+  "dr_chen": {
+    "name": "Dr. Alan Chen",
+    "role": "Echo Technician",
+    "bio": "The tech specialist who maintains echo devices. He believes in the sanctity of unaltered data.",
+    "relationship": 50,
+    "portrait": "🔬"
+  },
+  "officer_torres": {
+    "name": "Officer Miguel Torres",
+    "role": "Field Officer",
+    "bio": "Young officer who looks up to you. He wants justice but sometimes lacks experience.",
+    "relationship": 50,
+    "portrait": "👮"
+  },
+  "case1_victim": {
+    "name": "Kira Nomura",
+    "role": "Protester (Victim)",
+    "bio": "24-year-old activist fighting against corporate overreach. Found dead at protest site.",
+    "portrait": "🧑‍🦱"
+  },
+  "case1_witness1": {
+    "name": "David Park",
+    "role": "Security Guard",
+    "bio": "Corporate security officer present at the scene. Loyal to his employer.",
+    "portrait": "💂"
+  },
+  "case1_witness2": {
+    "name": "Elena Vasquez",
+    "role": "Fellow Protester",
+    "bio": "Kira's friend and protest organizer. Deeply affected by the death.",
+    "portrait": "👩‍🦰"
+  },
+  "case1_witness3": {
+    "name": "Marcus Webb",
+    "role": "Bystander",
+    "bio": "Passerby who captured footage on his device. Claims to be neutral.",
+    "portrait": "🧔"
+  },
+  "case2_victim": {
+    "name": "Julian Pierce",
+    "role": "Tech Executive (Victim)",
+    "bio": "CEO of SynthCore Industries. Found dead in his smart home.",
+    "portrait": "👨‍💼"
+  },
+  "case2_suspect": {
+    "name": "ARIA",
+    "role": "Synthetic AI",
+    "bio": "Julian's personal AI assistant. Prime suspect in his death.",
+    "portrait": "🤖"
+  },
+  "case2_witness1": {
+    "name": "Lisa Pierce",
+    "role": "Victim's Wife",
+    "bio": "Julian's wife. She was away during the incident but knows the household dynamics.",
+    "portrait": "👩‍💼"
+  },
+  "case2_witness2": {
+    "name": "Dr. Yuki Tanaka",
+    "role": "AI Specialist",
+    "bio": "Expert who can analyze ARIA's code for anomalies or viruses.",
+    "portrait": "👨‍🔬"
+  },
+  "case3_victim": {
+    "name": "Rachel Kim",
+    "role": "Investigative Journalist (Victim)",
+    "bio": "Reporter investigating corruption. Found dead with her echo device damaged.",
+    "portrait": "📰"
+  },
+  "case3_witness1": {
+    "name": "Thomas Grant",
+    "role": "Anonymous Source",
+    "bio": "Whistleblower who was meeting Rachel. His echo is heavily corrupted.",
+    "portrait": "🕵️"
+  },
+  "case3_witness2": {
+    "name": "Senator Victoria Cross",
+    "role": "Politician",
+    "bio": "Subject of Rachel's investigation. Has powerful connections.",
+    "portrait": "👩‍⚖️"
+  },
+  "case3_witness3": {
+    "name": "Alex Rivera",
+    "role": "Tech Forensics",
+    "bio": "Independent specialist who can restore corrupted echoes - for a price.",
+    "portrait": "💻"
+  }
+}

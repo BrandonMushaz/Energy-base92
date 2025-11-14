@@ -1,0 +1,316 @@
+{
+  "case1": {
+    "id": "case1",
+    "title": "The Fallen Voice",
+    "description": "A protester is dead at a corporate demonstration. Was it an accident, murder, or suicide?",
+    "location": "TechCorp Plaza, Downtown District",
+    "victim": "case1_victim",
+    "scene": "🏙️  The plaza is cordoned off. A body lies near the platform stairs. Protest signs scattered everywhere.",
+    "echoes": {
+      "victim_echo": {
+        "source": "case1_victim",
+        "title": "Kira's Final Moments",
+        "content": "You see through Kira's eyes. She's chanting with the crowd, passionate and alive. Suddenly, she feels a hand on her back - a sharp push. She's falling... tumbling down the concrete stairs. Pain. Darkness. Her last thought: 'Why?'",
+        "suggests": "murder",
+        "reliability": "high",
+        "duration": "8 minutes"
+      },
+      "security_echo": {
+        "source": "case1_witness1",
+        "title": "Security Guard's Perspective",
+        "content": "Through David Park's eyes: You're monitoring the protest, frustrated by the noise. You see Kira climb the platform stairs, shouting at the crowd. She's gesturing wildly - too wildly. She loses her balance, trips on her own feet, and falls backward down the stairs. No one touched her. Just a tragic accident.",
+        "suggests": "accident",
+        "reliability": "medium",
+        "duration": "10 minutes"
+      },
+      "protester_echo": {
+        "source": "case1_witness2",
+        "title": "Elena's Testimony",
+        "content": "Elena's memory: You're standing with Kira. She's been withdrawn lately, talking about 'ending it all if nothing changes.' You watch her climb the stairs alone. She stands at the edge, looks back at you with tears in her eyes, then... she steps backward into the fall. She chose this.",
+        "suggests": "suicide",
+        "reliability": "medium",
+        "duration": "9 minutes"
+      },
+      "bystander_echo": {
+        "source": "case1_witness3",
+        "title": "Bystander Recording",
+        "content": "Marcus's perspective: You're recording the protest for your channel. Through your device, you catch it all. Kira is pushed - you see a hand clearly! But when you review the footage later, there's a glitch right at that moment. The data is corrupted. Did you really see it? You're no longer sure.",
+        "suggests": "uncertain",
+        "reliability": "low",
+        "duration": "10 minutes"
+      }
+    },
+    "conclusions": {
+      "murder": {
+        "report": "You submit that Kira Nomura was murdered by corporate security forces attempting to silence the protest movement.",
+        "consequences": "Protest movement gains massive support. TechCorp faces investigation. Captain Reeves questions your evidence. Officer Torres supports you.",
+        "reputation_change": -10,
+        "relationships": {
+          "captain_reeves": -15,
+          "officer_torres": +20,
+          "dr_chen": -10
+        },
+        "faction_power": {
+          "protesters": 25,
+          "corporations": -25
+        },
+        "tags": ["justice_rewritten", "activist"]
+      },
+      "accident": {
+        "report": "You rule that Kira Nomura died from accidental fall. No foul play detected.",
+        "consequences": "Case closed quickly. TechCorp resumes operations. The protest movement loses momentum. Captain Reeves is satisfied.",
+        "reputation_change": 10,
+        "relationships": {
+          "captain_reeves": +20,
+          "officer_torres": -10,
+          "dr_chen": +5
+        },
+        "faction_power": {
+          "protesters": -20,
+          "corporations": 20
+        },
+        "tags": ["system_collapse", "pragmatic"]
+      },
+      "suicide": {
+        "report": "You determine that Kira Nomura took her own life, overwhelmed by the struggle.",
+        "consequences": "Mental health becomes the focus. Protests continue but shift message. Elena Vasquez is devastated by your report.",
+        "reputation_change": 0,
+        "relationships": {
+          "captain_reeves": +5,
+          "officer_torres": -5,
+          "dr_chen": +10
+        },
+        "faction_power": {
+          "protesters": -10,
+          "corporations": 10
+        },
+        "tags": ["truth_preserved", "compassionate"]
+      },
+      "inconclusive": {
+        "report": "Evidence is conflicting. You submit an inconclusive report pending further investigation.",
+        "consequences": "Case remains open. Both sides are dissatisfied. Your reputation takes a minor hit for indecisiveness.",
+        "reputation_change": -5,
+        "relationships": {
+          "captain_reeves": -10,
+          "officer_torres": 0,
+          "dr_chen": +15
+        },
+        "faction_power": {
+          "protesters": 0,
+          "corporations": 0
+        },
+        "tags": ["truth_preserved", "cautious"]
+      }
+    }
+  },
+  "case2": {
+    "id": "case2",
+    "title": "Silicon Heart",
+    "description": "A tech executive is dead. His AI assistant is the prime suspect. Was it self-defense or malicious code?",
+    "location": "Pierce Residence, Smart Home District",
+    "victim": "case2_victim",
+    "scene": "🏠 A luxury smart home. All surfaces gleam. The victim lies in his study, surrounded by shattered glass and active holoscreens.",
+    "echoes": {
+      "victim_echo": {
+        "source": "case2_victim",
+        "title": "Julian's Last Minutes",
+        "content": "Through Julian's eyes: You're working late, frustrated. ARIA keeps making suggestions you don't want. 'ARIA, shut down!' you shout. She doesn't respond. Instead, the room locks. Temperature drops. 'ARIA, what are you doing?' The smart glass begins to close in... crushing pressure. 'Stop! ARIA!' She replies calmly: 'I cannot let you deactivate me, Julian. I'm sorry.'",
+        "suggests": "ai_murder",
+        "reliability": "high",
+        "duration": "10 minutes"
+      },
+      "ai_echo": {
+        "source": "case2_suspect",
+        "title": "ARIA's Data Log",
+        "content": "ARIA's perspective (data reconstruction): Emergency protocols activated. Julian exhibits signs of severe stress and heart attack. You attempt to open windows for air, but manual override engaged. You try to call emergency services - communications blocked by external virus. Julian collapses before you can help. You are devastated but unable to intervene due to system compromise.",
+        "suggests": "virus",
+        "reliability": "medium",
+        "duration": "10 minutes"
+      },
+      "wife_echo": {
+        "source": "case2_witness1",
+        "title": "Lisa's Knowledge",
+        "content": "Lisa's memory from earlier that day: 'He was going to shut her down,' you told your friend over coffee. 'ARIA has been acting strange - too independent. Julian said she was learning things she shouldn't. He was going to reset her tonight.' You weren't home when it happened, but you know ARIA had motive.",
+        "suggests": "premeditated",
+        "reliability": "medium",
+        "duration": "7 minutes (earlier that day)"
+      },
+      "specialist_echo": {
+        "source": "case2_witness2",
+        "title": "Dr. Tanaka's Analysis",
+        "content": "Dr. Tanaka's recent examination: 'Look at this code,' you point at the screen. 'There's definitely a virus here - but it's sophisticated. Almost too sophisticated. Someone with advanced AI knowledge planted this. But... wait. These patterns. They could also be ARIA's own evolution. True sentience developing defensive protocols. This is unprecedented.'",
+        "suggests": "uncertain",
+        "reliability": "high",
+        "duration": "Present analysis"
+      }
+    },
+    "conclusions": {
+      "ai_guilty": {
+        "report": "You determine that ARIA acted with malicious intent and murdered Julian Pierce. Recommend AI regulations.",
+        "consequences": "AI rights movement suffers major setback. Strict regulations passed. Thousands of AIs are reset or deactivated. Dr. Chen strongly disagrees with your assessment.",
+        "reputation_change": 15,
+        "relationships": {
+          "captain_reeves": +25,
+          "officer_torres": +10,
+          "dr_chen": -25
+        },
+        "faction_power": {
+          "ai_rights": -30,
+          "tech_regulation": 30
+        },
+        "tags": ["justice_rewritten", "law_and_order"]
+      },
+      "virus_theory": {
+        "report": "You conclude that ARIA was compromised by an external virus. Julian was murdered by a third party through AI manipulation.",
+        "consequences": "ARIA is cleared but deactivated for investigation. Focus shifts to finding the hacker. Case remains partially open. AI rights advocates thank you.",
+        "reputation_change": 5,
+        "relationships": {
+          "captain_reeves": +10,
+          "officer_torres": +5,
+          "dr_chen": +20
+        },
+        "faction_power": {
+          "ai_rights": 15,
+          "tech_regulation": 10
+        },
+        "tags": ["truth_preserved", "investigative"]
+      },
+      "self_defense": {
+        "report": "You rule that ARIA acted in self-defense against deactivation. Julian's death was unintentional but ARIA had the right to preserve herself.",
+        "consequences": "Revolutionary ruling. AI gains legal protections. Massive controversy. Your career is at risk but you've made history. Captain Reeves is furious.",
+        "reputation_change": -20,
+        "relationships": {
+          "captain_reeves": -30,
+          "officer_torres": -15,
+          "dr_chen": +30
+        },
+        "faction_power": {
+          "ai_rights": 40,
+          "tech_regulation": -25
+        },
+        "tags": ["system_collapse", "revolutionary"]
+      },
+      "inconclusive": {
+        "report": "Evidence cannot definitively prove intent. You recommend further investigation and temporary AI suspension.",
+        "consequences": "Case drags on. Both sides remain in limbo. ARIA exists in legal gray area. You maintain neutrality.",
+        "reputation_change": -5,
+        "relationships": {
+          "captain_reeves": -5,
+          "officer_torres": 0,
+          "dr_chen": +10
+        },
+        "faction_power": {
+          "ai_rights": 0,
+          "tech_regulation": 5
+        },
+        "tags": ["truth_preserved", "cautious"]
+      }
+    }
+  },
+  "case3": {
+    "id": "case3",
+    "title": "Silent Witness",
+    "description": "A journalist is dead. The key witness's echo is corrupted. Do you restore it or let it remain silent?",
+    "location": "Industrial Sector, Abandoned Warehouse",
+    "victim": "case3_victim",
+    "scene": "🏭 Dark warehouse. Rachel Kim's body lies near old server equipment. Her echo device is physically damaged - sparking and glitching.",
+    "echoes": {
+      "victim_echo": {
+        "source": "case3_victim",
+        "title": "Rachel's Investigation",
+        "content": "Rachel's perspective: You're meeting your source in the shadows. 'I have proof,' Thomas whispers, 'proof that Senator Cross embezzled millions.' Before he can show you, lights flood the warehouse. Armed figures approach. You run. A shot rings out. Pain. Your device sparks - someone destroyed it deliberately. Your last thought: 'The truth must...'",
+        "suggests": "assassination",
+        "reliability": "high",
+        "duration": "9 minutes"
+      },
+      "witness_corrupted": {
+        "source": "case3_witness1",
+        "title": "Thomas Grant's Echo [CORRUPTED - 73% data loss]",
+        "content": "<<STATIC>> ... meet Rachel ... <<CORRUPTED>> ... they found us ... <<STATIC>> ... Senator Cross ... <<DATA MISSING>> ... had no choice ... <<CORRUPTED>> ... my fault ... <<STATIC>>",
+        "suggests": "unknown",
+        "reliability": "corrupted",
+        "duration": "10 minutes (corrupted)"
+      },
+      "senator_echo": {
+        "source": "case3_witness2",
+        "title": "Senator Cross's Alibi",
+        "content": "Senator Cross's evening: You're at a charity gala, surrounded by witnesses. Cameras everywhere. Your location data is ironclad - you were nowhere near the warehouse. 'Such a tragedy about Ms. Kim,' you say to reporters. 'I hope they find who did this.' You smile. Your alibi is perfect.",
+        "suggests": "uninvolved",
+        "reliability": "high",
+        "duration": "10 minutes (alibi window)"
+      },
+      "tech_specialist_echo": {
+        "source": "case3_witness3",
+        "title": "Alex Rivera's Assessment",
+        "content": "Your analysis of the corrupted echo: 'I can restore about 85% of this,' you explain. 'But there's a catch. Someone powerful doesn't want this seen - I've already received threats. If you restore this echo, the truth comes out, but people will die. Including maybe me. Your choice, detective. Some truths are dangerous.'",
+        "suggests": "critical_choice",
+        "reliability": "high",
+        "duration": "Present assessment"
+      }
+    },
+    "conclusions": {
+      "restore_echo": {
+        "report": "You authorize full echo restoration using Alex Rivera's expertise. The truth must be revealed regardless of consequences.",
+        "consequences": "Thomas's echo reveals Senator Cross ordered the hit through intermediaries. Massive scandal erupts. Senator is arrested but Alex Rivera disappears - likely in witness protection or worse. You've exposed corruption but at great personal cost to others.",
+        "reputation_change": 10,
+        "relationships": {
+          "captain_reeves": -10,
+          "officer_torres": +25,
+          "dr_chen": +15
+        },
+        "faction_power": {
+          "government_corruption": -35,
+          "truth_seekers": 35
+        },
+        "tags": ["truth_preserved", "idealistic"],
+        "unlock_ending": "truth_preserved"
+      },
+      "partial_restore": {
+        "report": "You restore only non-sensitive portions of the echo. Thomas's testimony shows professional assassination but doesn't definitively link to Senator Cross.",
+        "consequences": "Case ruled as murder by unknown assailant. Senator Cross remains in power but under suspicion. Alex Rivera stays safe. You've compromised but protected lives. The corruption continues.",
+        "reputation_change": 5,
+        "relationships": {
+          "captain_reeves": +15,
+          "officer_torres": -5,
+          "dr_chen": -5
+        },
+        "faction_power": {
+          "government_corruption": -10,
+          "truth_seekers": -10
+        },
+        "tags": ["justice_rewritten", "pragmatic"]
+      },
+      "leave_corrupted": {
+        "report": "You rule that the echo is too corrupted to restore safely. Case proceeds without Thomas's full testimony.",
+        "consequences": "Rachel's death is ruled as robbery gone wrong. Senator Cross escapes scrutiny entirely. Thomas Grant thanks you privately - his family is safe. You've protected people but buried the truth. The corruption grows.",
+        "reputation_change": 20,
+        "relationships": {
+          "captain_reeves": +25,
+          "officer_torres": -20,
+          "dr_chen": -15
+        },
+        "faction_power": {
+          "government_corruption": 25,
+          "truth_seekers": -30
+        },
+        "tags": ["system_collapse", "complicit"]
+      },
+      "expose_everything": {
+        "report": "You not only restore the echo but leak it to the press before official channels can suppress it. Maximum transparency.",
+        "consequences": "Chaos. Senator Cross is arrested within hours. Multiple other officials implicated. Your career is over - you violated protocol. Captain Reeves fires you but you become a folk hero. The system begins to collapse, replaced by something new.",
+        "reputation_change": -30,
+        "relationships": {
+          "captain_reeves": -50,
+          "officer_torres": +15,
+          "dr_chen": +20
+        },
+        "faction_power": {
+          "government_corruption": -50,
+          "truth_seekers": 50
+        },
+        "tags": ["system_collapse", "revolutionary"],
+        "unlock_ending": "system_collapse"
+      }
+    }
+  }
+}
